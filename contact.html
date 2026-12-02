@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Tulipan Solutions</title>
+<meta name="description" content="Start a conversation with Tulipan Solutions. Messages go straight to our principals.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tulipan Solutions">
+<meta property="og:title" content="Contact — Tulipan Solutions">
+<meta property="og:description" content="Start a conversation with Tulipan Solutions. Messages go straight to our principals.">
+<meta property="og:image" content="https://tulipansolutions.com/images/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://tulipansolutions.com/contact.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1F5C45">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="logo-big" href="index.html" aria-label="Tulipan Solutions home"><img src="images/tulipan-logo-green.png" alt="Tulipan Solutions"></a>
+    <nav class="mast-nav" aria-label="Primary">
+      <a href="index.html#foryou">Who We Serve</a>
+      <a href="index.html#foryou">Skills</a>
+      <a href="team.html">Our Team</a>
+      <a class="btn" href="contact.html">Start a Conversation</a>
+    </nav>
+  </div>
+</header>
+
+<header class="site-header floating" aria-hidden="true">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Tulipan Solutions home"><img src="images/tulipan-logo-cream.png" alt="Tulipan Solutions"></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav" id="nav">
+      <div class="nav-links">
+      <a href="index.html#foryou">Who We Serve</a>
+      <a href="index.html#foryou">Skills</a>
+      <a href="team.html">Our Team</a>
+      </div>
+      <a class="btn light" href="contact.html">Start a Conversation</a>
+    </nav>
+  </div>
+</header>
+
+<section class="contact" id="form">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">CONTACT</div>
+      <h1>Start with a Question. We'll Bring a Few of Our Own.</h1>
+      <p class="lede">Planning ahead, mid-crisis, or somewhere in between — tell us where you are, and we'll tell you what we see. Messages go straight to our principals.</p>
+      <div class="offices-block">
+        <div class="eyebrow">OFFICES</div>
+        <div class="office-grid">
+          <address><b>Honolulu</b>201 Merchant Street<br>Suite 2307<br>Honolulu, HI 96813</address>
+          <address><b>New Orleans</b>4157 St. Louis Street<br>New Orleans, LA 70119</address>
+          <address><b>Washington, DC Area</b>4075 Wilson Blvd<br>Suite 42, 8th Floor<br>Arlington, VA 22203</address>
+          <address><b>West Palm Beach</b>222 Lakeview Ave<br>Suite 800<br>West Palm Beach, FL 33401</address>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div id="form-wrap">
+        <form id="contact-form" class="form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/contact.html?sent=1">
+          <input type="hidden" name="form-name" value="contact">
+          <p style="display:none"><label>Leave empty: <input name="bot-field"></label></p>
+          <div class="row">
+            <div><label class="lbl" for="c-name">Name</label><input class="fld" id="c-name" name="name" type="text" required autocomplete="name"></div>
+            <div><label class="lbl" for="c-email">Email</label><input class="fld" id="c-email" name="email" type="email" required autocomplete="email"></div>
+          </div>
+          <div class="row">
+            <div><label class="lbl" for="c-org">Organization</label><input class="fld" id="c-org" name="organization" type="text" autocomplete="organization"></div>
+            <div><label class="lbl" for="c-type">I work for a…</label>
+              <select class="fld" id="c-type" name="audience">
+                <option value="">Choose one</option>
+                <option>Government — Local, State, or Federal</option>
+                <option>Utility / Energy</option>
+                <option>Education — K-12, Higher Ed, or Statewide</option>
+                <option>Nonprofit or P3</option>
+                <option>Aviation</option>
+                <option>Private Industry</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div><label class="lbl" for="c-msg">What's on your plate?</label><textarea class="fld" id="c-msg" name="message" rows="6" required placeholder="A sentence or two is plenty — a storm, a grant deadline, a project that won't pencil, a dashboard nobody trusts."></textarea></div>
+          <div class="form-foot">
+            <small>Goes straight to our principals. No newsletters, no sales sequence.</small>
+            <button type="submit" class="btn">Send Message</button>
+          </div>
+        </form>
+      </div>
+      <div id="thanks" class="thanks" style="display:none">
+        <div class="check"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FAF6EF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></div>
+        <h2>Thanks — It's on Its Way.</h2>
+        <p>Our principals have it. Expect a reply within one business day.</p>
+        <button type="button" id="send-another" class="btn ghost">Send Another</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img src="images/tulipan-logo-cream.png" alt="Tulipan Solutions">
+    <nav><a href="index.html#foryou">Who We Serve</a><a href="index.html#foryou">Skills</a><a href="team.html">Our Team</a><a href="contact.html">Contact</a></nav>
+    <div class="meta"><div class="offices">Offices in Honolulu, HI &nbsp;·&nbsp; New Orleans, LA &nbsp;·&nbsp; Washington, DC Area &nbsp;·&nbsp; West Palm Beach, FL</div><div class="copy">© 2026 Tulipan Solutions, LLC</div></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
