@@ -329,3 +329,6 @@ body.modal-open{overflow:hidden}
 .nf{padding:72px 0 96px;text-align:center}
 .nf h1{margin-bottom:14px}
 .nf p{max-width:520px;margin:0 auto 26px}
+.client-card.aw{flex-direction:column;gap:6px}
+.client-card.aw img{max-height:34px}
+.client-name{font-family:"Public Sans",sans-serif;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#2b2b2b;white-space:nowrap}
